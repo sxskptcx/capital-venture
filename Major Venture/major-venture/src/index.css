@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* Force the app to take up the full screen so centering works */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* Recommended for games to prevent accidental scrolling */
+  background-color: #0f172a; /* Dark background default */
+}
+
+@keyframes marquee {
+  0% { transform: translateX(100vw); }
+  100% { transform: translateX(-100%); }
+}
+
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+  display: inline-block;
+  white-space: nowrap;
+}
